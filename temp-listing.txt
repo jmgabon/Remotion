@@ -1,0 +1,7 @@
+﻿C:\Users\gabon\OneDrive\Desktop\AI Projects\Remotion\episodes\ep007-huss\script-draft.md
+LICENSE.md
+package.json
+README.md
+remotion-cli.js
+remotionb-cli.js
+remotiond-cli.js

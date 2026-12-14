@@ -1,0 +1,11 @@
+{
+  "title": "Voice test",
+  "hook": "A day on Jupiter is HOW short?!",
+  "background": "jupiter-day",
+  "cast": { "stix": "left", "bulb": "right" },
+  "lines": [
+    { "character": "stix", "text": "Wait… a day on Jupiter is only TEN hours?!", "emotion": "shocked", "gesture": "point", "camera": "punch" },
+    { "character": "bulb", "text": "Great. Even less time for you to be right.", "emotion": "happy", "react": "angry", "camera": "close", "pauseAfter": 0.6 },
+    { "character": "narrator", "text": "What if you were born on Jupiter?", "emotion": "confused", "camera": "wide", "background": "jupiter-night" }
+  ]
+}

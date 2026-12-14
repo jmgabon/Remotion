@@ -1,0 +1,18 @@
+{
+  "title": "What if you were born on Neptune?",
+  "hook": "Dead before turning 1?!",
+  "background": "space-neptune",
+  "cast": {"stix": "left", "bulb": "right"},
+  "endCard": "none",
+  "lines": [
+    {"character": "stix", "text": "I'd be DEAD before my first birthday!", "emotion": "panicked", "camera": "close", "pauseAfter": 0},
+    {"character": "bulb", "text": "If you were born on Neptune, yes. One year there is 165 of ours.", "emotion": "neutral", "react": "confused", "camera": "zoom", "pauseAfter": 0.15},
+    {"character": "stix", "text": "So my first birthday is at… 165?!", "emotion": "shocked", "camera": "close", "background": "neptune-day", "pauseAfter": 0.2},
+    {"character": "bulb", "text": "Neptune's own first birthday? 2011. It was found in 1846.", "emotion": "happy", "camera": "zoom", "pauseAfter": 0.15},
+    {"character": "stix", "text": "So nobody from its baby shower made it to the PARTY?!", "emotion": "shocked", "camera": "zoom", "pauseAfter": 0},
+    {"character": "bulb", "text": "Also, it's an ice giant. No solid ground.", "emotion": "neutral", "react": "panicked", "camera": "wide", "pauseAfter": 0.05},
+    {"character": "stix", "text": "Not AGAIN!", "emotion": "shocked", "action": "fall", "pauseAfter": 0.15},
+    {"character": "bulb", "text": "Windiest world in the solar system. Good luck with the candles.", "emotion": "neutral", "react": "worried", "camera": "wide", "background": "neptune-night", "pauseAfter": 0.75},
+    {"character": "stix", "text": "Earth! One birthday a year! I'm never leaving. Because on Neptune…", "emotion": "happy", "action": "land", "background": "earth-day"}
+  ]
+}

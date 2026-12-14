@@ -1,0 +1,86 @@
+{
+  "source": "elevenlabs",
+  "character": "stix",
+  "text": "And now?!",
+  "voiceId": "n27L8GNoVt7SPUboEQb7",
+  "modelId": "eleven_multilingual_v2",
+  "durationSec": 0.836,
+  "mp3Bytes": 14253,
+  "words": [
+    {
+      "word": "And",
+      "start": 0,
+      "end": 0.163
+    },
+    {
+      "word": "now?!",
+      "start": 0.221,
+      "end": 0.836
+    }
+  ],
+  "alignment": {
+    "characters": [
+      "A",
+      "n",
+      "d",
+      " ",
+      "n",
+      "o",
+      "w",
+      "?",
+      "!"
+    ],
+    "character_start_times_seconds": [
+      0,
+      0.081,
+      0.128,
+      0.163,
+      0.221,
+      0.267,
+      0.36,
+      0.43,
+      0.557
+    ],
+    "character_end_times_seconds": [
+      0.081,
+      0.128,
+      0.163,
+      0.221,
+      0.267,
+      0.36,
+      0.43,
+      0.557,
+      0.836
+    ]
+  },
+  "loudnessFps": 30,
+  "loudness": [
+    0,
+    0.29,
+    0.95,
+    0.55,
+    0.18,
+    0.16,
+    0.58,
+    0.86,
+    0.75,
+    0.82,
+    1,
+    1,
+    1,
+    0.88,
+    0.58,
+    0.31,
+    0.09,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "loudnessFor": 14253
+}

@@ -1,0 +1,7 @@
+{
+  "title": "Huss voice test",
+  "background": "earth-night",
+  "lines": [
+    {"character": "stix", "text": "Huss! ... huss-huss-huss-huss-huss!", "voice": {"stability": 0.3, "style": 0.7, "speed": 1.15, "use_speaker_boost": true}}
+  ]
+}

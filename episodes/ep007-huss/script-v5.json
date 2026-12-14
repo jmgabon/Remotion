@@ -1,0 +1,22 @@
+{
+  "title": "Who made HUSS HUSS HUSS?",
+  "hook": "EVERYONE PARTIED BUT ME",
+  "background": "court-night",
+  "cast": { "stix": "left", "bulb": "right" },
+  "endCard": "none",
+  "question": "What are YOU grinding? 👇",
+  "lines": [
+    {"character": "stix", "text": "HUSS HUSS HUSS! HUSS HUSS HUSS!", "emotion": "angry", "camera": "close", "gesture": "dribble", "cue": "party", "pauseAfter": 0.1},
+    {"character": "bulb", "text": "Everyone's partying. You're dribbling alone.", "emotion": "neutral", "react": "confused", "camera": "wide", "pauseAfter": 0.1},
+    {"character": "stix", "text": "Because I'm GRINDING!", "emotion": "happy", "camera": "close", "gesture": "dribble", "pauseAfter": 0.1},
+    {"character": "bulb", "text": "Bragging about the grind? Old joke.", "emotion": "neutral", "react": "worried", "camera": "zoom", "pauseAfter": 0.1},
+    {"character": "stix", "text": "So who made it FAMOUS?!", "emotion": "shocked", "camera": "close", "gesture": "shrug", "pauseAfter": 0.1},
+    {"character": "bulb", "text": "Larpniverse, on TikTok. November 13th.", "emotion": "neutral", "react": "confused", "camera": "zoom", "cue": "credit", "pauseAfter": 0.1},
+    {"character": "bulb", "text": "His Roblox baller skips every party.", "emotion": "neutral", "react": "shocked", "camera": "wide", "pauseAfter": 0.1},
+    {"character": "stix", "text": "That's ME!", "emotion": "happy", "camera": "wide", "gesture": "thumbsUp", "pauseAfter": 0.1},
+    {"character": "bulb", "text": "Not you. Two days later, a dance REMIX.", "emotion": "happy", "react": "confused", "camera": "close", "cue": "remix", "pauseAfter": 0.1},
+    {"character": "stix", "text": "So the anti-party song plays at PARTIES?!", "emotion": "shocked", "camera": "close", "cue": "flash", "pauseAfter": 0.7},
+    {"character": "bulb", "text": "Probably. Still without you.", "emotion": "happy", "react": "worried", "camera": "zoom", "pauseAfter": 0.1},
+    {"character": "stix", "text": "WITHOUT ME?!", "emotion": "panicked", "camera": "close", "pauseAfter": 0.9}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "What if you were born on Jupiter?",
+  "hook": "24 and still in diapers?!",
+  "background": "space",
+  "cast": { "stix": "left", "bulb": "right" },
+  "endCard": "none",
+  "lines": [
+    { "character": "stix", "text": "If you were born on Jupiter… you'd still be in diapers at 24.", "emotion": "shocked", "camera": "punch" },
+    { "character": "bulb", "text": "Fifth planet from the Sun. One year there is almost 12 of ours.", "emotion": "neutral", "react": "confused", "camera": "wide" },
+    { "character": "stix", "text": "So at 24 I'm… TWO?!", "emotion": "shocked", "camera": "punch", "background": "jupiter-day", "wear": "diaper", "pauseAfter": 0.4 },
+    { "character": "bulb", "text": "Happy second birthday. Also, there's no floor.", "emotion": "neutral", "react": "worried", "camera": "wide" },
+    { "character": "stix", "text": "More than 2.5 times Earth's gravity. Even my diaper weighs a ton.", "emotion": "angry", "camera": "zoom", "action": "fall" },
+    { "character": "stix", "text": "Fine. I'll just sleep it off.", "emotion": "worried", "gesture": "shrug", "camera": "wide" },
+    { "character": "bulb", "text": "Days here last under 10 hours.", "emotion": "happy", "camera": "close" },
+    { "character": "stix", "text": "Night AGAIN?!", "emotion": "shocked", "camera": "close", "background": "jupiter-night", "pauseAfter": 0.4 },
+    { "character": "stix", "text": "Upside: 115 moons!", "emotion": "happy", "gesture": "point", "camera": "wide" },
+    { "character": "bulb", "text": "And not one remembers your birthday.", "emotion": "neutral", "react": "panicked", "camera": "close", "pauseAfter": 0.9 },
+    { "character": "stix", "text": "Phew… a floor! I'm home.", "emotion": "happy", "gesture": "thumbsUp", "camera": "wide", "background": "earth-day", "wear": "none", "action": "land", "pauseAfter": 0.6 },
+    { "character": "stix", "text": "Because if you were born on Jupiter…", "emotion": "worried", "camera": "close" }
+  ]
+}

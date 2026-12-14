@@ -1,0 +1,18 @@
+{
+  "title": "Why 'Only 2 Left!' makes you panic-buy",
+  "hook": "Why you panic-buy",
+  "background": "shop-app",
+  "cast": {"stix": "left", "bulb": "right"},
+  "endCard": "none",
+  "lines": [
+    {"character": "stix", "text": "ONLY TWO LEFT?! Take my money!", "emotion": "panicked", "camera": "close", "gesture": "point", "cue": "stock", "pauseAfter": 0},
+    {"character": "bulb", "text": "It's twelve-twelve. That number is hacking your brain.", "emotion": "neutral", "react": "confused", "camera": "zoom", "pauseAfter": 0.15},
+    {"character": "stix", "text": "No! I NEED it! …What is it?", "emotion": "confused", "camera": "close", "gesture": "headTilt", "pauseAfter": 0.1},
+    {"character": "bulb", "text": "Same cookie. Jar of ten? Meh. Jar of TWO? GIMME!", "react": "confused", "camera": "zoom", "pauseAfter": 0.3},
+    {"character": "stix", "text": "But it's the SAME cookie!", "emotion": "confused", "react": "neutral", "camera": "wide", "gesture": "shrug", "pauseAfter": 0.1},
+    {"character": "bulb", "text": "Exactly. Online, low-stock signs boost sales 14 percent.", "react": "shocked", "camera": "zoom", "cue": "rush", "pauseAfter": 0.3},
+    {"character": "stix", "text": "So EVERYBODY falls for it?!", "emotion": "shocked", "camera": "close", "gesture": "point", "pauseAfter": 0.6},
+    {"character": "bulb", "text": "Yep. Then they send it back. 17 percent more often.", "react": "worried", "camera": "zoom", "cue": "return", "pauseAfter": 0.15},
+    {"character": "stix", "text": "Then I'll CANCEL! …Wait, how many left?", "emotion": "angry", "react": "neutral", "camera": "close", "cue": "stock"}
+  ]
+}

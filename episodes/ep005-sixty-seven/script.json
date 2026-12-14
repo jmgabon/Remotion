@@ -1,0 +1,21 @@
+{
+  "title": "67 means NOTHING (and it's already dead)",
+  "hook": "MY TEACHER BANNED 67",
+  "background": "school",
+  "cast": {"stix": "left", "bulb": "right"},
+  "endCard": "none",
+  "question": "Did YOUR school ban 67? 👇",
+  "lines": [
+    {"character": "stix", "text": "My teacher BANNED SIX-SEVEN!", "emotion": "panicked", "camera": "close", "gesture": "sixSeven", "cue": "ban", "sfx": "hit", "pauseAfter": 0.25},
+    {"character": "bulb", "text": "Schools banned it, yes. One line in a song.", "emotion": "neutral", "react": "worried", "camera": "zoom", "pauseAfter": 0.3},
+    {"character": "stix", "text": "ONE line?! So what does it MEAN?!", "emotion": "confused", "camera": "close", "gesture": "headTilt", "pauseAfter": 0.25},
+    {"character": "bulb", "text": "Nothing. A KID did the hand thing on camera.", "emotion": "neutral", "react": "shocked", "camera": "zoom", "cue": "kid", "pauseAfter": 0.3},
+    {"character": "stix", "text": "So everyone copied a KID?!", "emotion": "shocked", "camera": "close", "gesture": "facepalm", "pauseAfter": 0.3},
+    {"character": "bulb", "text": "Basketball edits: LaMelo is six-foot-seven.", "emotion": "neutral", "react": "confused", "camera": "zoom", "cue": "tall", "pauseAfter": 0.3},
+    {"character": "stix", "text": "So it means TALL!", "emotion": "happy", "camera": "close", "gesture": "point", "pauseAfter": 0.3},
+    {"character": "bulb", "text": "No. Even Skrilla says it means NOTHING.", "emotion": "neutral", "react": "shocked", "camera": "punch", "cue": "cross", "pauseAfter": 0.35},
+    {"character": "stix", "text": "Even the PRIME MINISTER did it!", "emotion": "angry", "react": "worried", "camera": "wide", "gesture": "sixSeven", "cue": "news", "pauseAfter": 0.3},
+    {"character": "bulb", "text": "And said sorry. Then it DIED in March.", "emotion": "neutral", "react": "shocked", "camera": "zoom", "cue": "grave", "pauseAfter": 0.6},
+    {"character": "stix", "text": "…Still SIX-SEVEN forever!", "emotion": "happy", "camera": "close", "gesture": "sixSeven", "pauseAfter": 0.3}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "cartoon-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion cartoon video system",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render",
+    "still": "remotion still",
+    "lint": "tsc",
+    "voice": "node scripts/voice.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "7.0.2"
+  }
+}

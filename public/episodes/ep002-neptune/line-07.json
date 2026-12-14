@@ -1,0 +1,91 @@
+{
+  "source": "elevenlabs",
+  "character": "stix",
+  "text": "Not AGAIN!",
+  "voiceId": "n27L8GNoVt7SPUboEQb7",
+  "modelId": "eleven_multilingual_v2",
+  "durationSec": 0.929,
+  "mp3Bytes": 15925,
+  "words": [
+    {
+      "word": "Not",
+      "start": 0,
+      "end": 0.244
+    },
+    {
+      "word": "AGAIN!",
+      "start": 0.29,
+      "end": 0.929
+    }
+  ],
+  "alignment": {
+    "characters": [
+      "N",
+      "o",
+      "t",
+      " ",
+      "A",
+      "G",
+      "A",
+      "I",
+      "N",
+      "!"
+    ],
+    "character_start_times_seconds": [
+      0,
+      0.104,
+      0.197,
+      0.244,
+      0.29,
+      0.348,
+      0.441,
+      0.58,
+      0.627,
+      0.755
+    ],
+    "character_end_times_seconds": [
+      0.104,
+      0.197,
+      0.244,
+      0.29,
+      0.348,
+      0.441,
+      0.58,
+      0.627,
+      0.755,
+      0.929
+    ]
+  },
+  "loudnessFps": 30,
+  "loudness": [
+    0,
+    0.1,
+    0.37,
+    0.63,
+    0.74,
+    0.99,
+    0.45,
+    0.95,
+    0.69,
+    0.14,
+    0.1,
+    0,
+    0.79,
+    1,
+    0.86,
+    0.85,
+    0.92,
+    1,
+    1,
+    0.95,
+    0.82,
+    0.29,
+    0.26,
+    0.29,
+    0.47,
+    0.1,
+    0,
+    0
+  ],
+  "loudnessFor": 15925
+}

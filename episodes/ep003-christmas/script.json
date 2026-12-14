@@ -1,0 +1,20 @@
+{
+  "title": "Why does Christmas get sadder as you get older?",
+  "hook": "Why Christmas gets sadder",
+  "background": "earth-snow-night",
+  "extras": "christmas",
+  "cast": {"stix": "left", "bulb": "right"},
+  "endCard": "none",
+  "question": "What's YOUR % now? 👇",
+  "lines": [
+    {"character": "stix", "text": "Christmas is BROKEN! It used to last forever!", "emotion": "shocked", "camera": "close", "wear": "santa-hat", "cue": "broken", "pauseAfter": 0},
+    {"character": "bulb", "text": "At five, one year was 20 percent of your life.", "emotion": "neutral", "react": "confused", "camera": "zoom", "pauseAfter": 0.15},
+    {"character": "stix", "text": "And now?!", "emotion": "worried", "camera": "close", "gesture": "headTilt", "pauseAfter": 0.1},
+    {"character": "bulb", "text": "3 percent. Your whole year is a blink.", "react": "shocked", "camera": "zoom", "pauseAfter": 0.4},
+    {"character": "stix", "text": "At least I still have SANTA!", "emotion": "happy", "camera": "wide", "gesture": "thumbsUp", "pauseAfter": 0.1},
+    {"character": "bulb", "text": "The average kid stops believing at 8.", "react": "shocked", "camera": "zoom", "cue": "sleigh", "pauseAfter": 0.4},
+    {"character": "stix", "text": "NOBODY told ME?!", "emotion": "shocked", "camera": "close", "gesture": "facepalm", "pauseAfter": 0.6},
+    {"character": "bulb", "text": "And your brain only saves new stuff. Same tree, same songs? It hits SKIP.", "react": "panicked", "camera": "zoom", "pauseAfter": 0.15},
+    {"character": "stix", "text": "Dear Santa… I want a NEW brain!", "emotion": "happy", "react": "neutral", "camera": "wide", "gesture": "point"}
+  ]
+}

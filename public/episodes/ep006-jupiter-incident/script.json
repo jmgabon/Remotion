@@ -1,0 +1,22 @@
+{
+  "title": "The Jupiter Incident was FAKE",
+  "hook": "JUPITER INCIDENT 2011",
+  "background": "space",
+  "cast": { "stix": "left", "bulb": "right" },
+  "endCard": "none",
+  "tape": true,
+  "question": "Who survived in YOUR version? 👇",
+  "lines": [
+    {"character": "stix", "text": "KEYS! The KEYS! THEY GOT US TO JUPITER!", "emotion": "panicked", "voice": {"stability": 0.3, "style": 0.85, "use_speaker_boost": true}, "camera": "close", "wear": "helmet", "cue": "keys", "sfx": "hit", "pauseAfter": 0.15},
+    {"character": "bulb", "text": "It's a meme. Fake black-box tapes.", "emotion": "neutral", "react": "confused", "camera": "wide", "background": "phone-feed", "cue": "reveal", "pauseAfter": 0.3},
+    {"character": "stix", "text": "FAKE?! But that was SPEED screaming!", "emotion": "shocked", "camera": "close", "wear": "none", "pauseAfter": 0.25},
+    {"character": "bulb", "text": "Real stream clips, chopped into a space story.", "emotion": "neutral", "react": "worried", "camera": "zoom", "cue": "clips", "pauseAfter": 0.3},
+    {"character": "stix", "text": "So who made it OUT?!", "emotion": "worried", "camera": "close", "pauseAfter": 0.2},
+    {"character": "bulb", "text": "Most fans say CaseOh. Lone survivor.", "emotion": "happy", "react": "shocked", "camera": "zoom", "cue": "survivor", "pauseAfter": 0.3},
+    {"character": "stix", "text": "Then I'll be survivor number TWO!", "emotion": "happy", "camera": "wide", "gesture": "thumbsUp", "pauseAfter": 0.3},
+    {"character": "bulb", "text": "The REAL 2011 Jupiter trip? NASA's Juno.", "emotion": "neutral", "react": "confused", "camera": "zoom", "cue": "juno", "pauseAfter": 0.3},
+    {"character": "stix", "text": "So who was DRIVING?!", "emotion": "shocked", "camera": "close", "gesture": "shrug", "pauseAfter": 0.3},
+    {"character": "bulb", "text": "Nobody. It took five YEARS to get there.", "emotion": "happy", "react": "panicked", "camera": "zoom", "cue": "years", "pauseAfter": 0.7},
+    {"character": "stix", "text": "Five YEARS?! …Then what's that JINGLING?", "emotion": "panicked", "camera": "close", "wear": "helmet", "background": "space", "cue": "keys", "pauseAfter": 0.3}
+  ]
+}

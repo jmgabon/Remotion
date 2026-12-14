@@ -1,0 +1,21 @@
+{
+  "title": "What if you were born on Neptune?",
+  "hook": "Dead before turning 1?!",
+  "background": "space-neptune",
+  "cast": { "stix": "left", "bulb": "right" },
+  "endCard": "none",
+  "lines": [
+    { "character": "stix", "text": "Born on Neptune? You'd die before your first birthday.", "emotion": "shocked", "camera": "punch" },
+    { "character": "bulb", "text": "One Neptune year is 165 of ours.", "emotion": "neutral", "react": "confused", "camera": "wide" },
+    { "character": "stix", "text": "So my first birthday is at… 165?!", "emotion": "shocked", "camera": "punch", "background": "neptune-day", "pauseAfter": 0.4 },
+    { "character": "bulb", "text": "Neptune was discovered in 1846. Its first birthday was 2011.", "emotion": "happy", "camera": "close" },
+    { "character": "stix", "text": "So nobody from its baby shower made it to the party?!", "emotion": "shocked", "camera": "zoom" },
+    { "character": "bulb", "text": "Also, it's an ice giant. No solid ground.", "emotion": "neutral", "react": "panicked", "camera": "wide" },
+    { "character": "stix", "text": "Not AGAIN!", "emotion": "shocked", "action": "fall" },
+    { "character": "stix", "text": "Okay… how many sleeps till my birthday?", "emotion": "worried", "gesture": "headTilt", "camera": "wide" },
+    { "character": "bulb", "text": "Days are 16 hours. About ninety thousand sleeps.", "emotion": "happy", "camera": "close", "background": "neptune-night" },
+    { "character": "stix", "text": "Sleep?! In THIS wind?!", "emotion": "panicked", "camera": "close" },
+    { "character": "bulb", "text": "Windiest world in the solar system. Over 2,000 km/h. Good luck with the candles.", "emotion": "neutral", "react": "worried", "camera": "wide", "pauseAfter": 0.9 },
+    { "character": "stix", "text": "Earth! One birthday a year! I'm never leaving. Because…", "emotion": "happy", "action": "land", "background": "earth-day" }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "source": "elevenlabs",
+  "character": "stix",
+  "text": "WITHOUT ME?!",
+  "voiceId": "n27L8GNoVt7SPUboEQb7",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {},
+  "durationSec": 0.975,
+  "mp3Bytes": 16761,
+  "words": [
+    {
+      "word": "WITHOUT",
+      "start": 0,
+      "end": 0.337
+    },
+    {
+      "word": "ME?!",
+      "start": 0.372,
+      "end": 0.975
+    }
+  ],
+  "alignment": {
+    "characters": [
+      "W",
+      "I",
+      "T",
+      "H",
+      "O",
+      "U",
+      "T",
+      " ",
+      "M",
+      "E",
+      "?",
+      "!"
+    ],
+    "character_start_times_seconds": [
+      0,
+      0.081,
+      0.128,
+      0.151,
+      0.197,
+      0.244,
+      0.302,
+      0.337,
+      0.372,
+      0.418,
+      0.58,
+      0.639
+    ],
+    "character_end_times_seconds": [
+      0.081,
+      0.128,
+      0.151,
+      0.197,
+      0.244,
+      0.302,
+      0.337,
+      0.372,
+      0.418,
+      0.58,
+      0.639,
+      0.975
+    ]
+  },
+  "loudnessFps": 30,
+  "loudness": [
+    0,
+    0.32,
+    0.93,
+    1,
+    0.84,
+    1,
+    1,
+    0.89,
+    0.87,
+    0.15,
+    0.23,
+    0.72,
+    0.95,
+    0.8,
+    0.71,
+    0.82,
+    0.93,
+    0.4,
+    0.08,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "loudnessFor": 16761
+}

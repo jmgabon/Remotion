@@ -1,0 +1,1 @@
+- [Theme not fixed, goal is profit](video-theme-open.md) — ignore playbook's Filipino/Tagalog defaults; English or trending content possible

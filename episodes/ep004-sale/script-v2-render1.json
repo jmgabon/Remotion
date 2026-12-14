@@ -1,0 +1,18 @@
+{
+  "title": "Why 'Only 2 Left!' makes you panic-buy",
+  "hook": "Why you panic-buy",
+  "background": "shop-app",
+  "cast": {"stix": "left", "bulb": "right"},
+  "endCard": "none",
+  "lines": [
+    {"character": "stix", "text": "ONLY TWO LEFT?! Take my money!", "emotion": "panicked", "camera": "close", "gesture": "point", "cue": "stock", "pauseAfter": 0},
+    {"character": "bulb", "text": "It's twelve-twelve. That number is hacking your brain.", "emotion": "neutral", "react": "confused", "camera": "zoom", "pauseAfter": 0.15},
+    {"character": "stix", "text": "No! I NEED it! …What is it?", "emotion": "confused", "camera": "close", "gesture": "headTilt", "pauseAfter": 0.1},
+    {"character": "bulb", "text": "Same cookie. From a jar of 2? People liked it MORE.", "react": "worried", "camera": "zoom", "pauseAfter": 0.3},
+    {"character": "stix", "text": "Ha! Good thing I'm not a cookie!", "emotion": "happy", "react": "neutral", "camera": "wide", "gesture": "thumbsUp", "pauseAfter": 0.1},
+    {"character": "bulb", "text": "Flash sale says low stock? Sales jump 14 percent.", "react": "shocked", "camera": "zoom", "cue": "rush", "pauseAfter": 0.3},
+    {"character": "stix", "text": "So EVERYBODY panic-buys?!", "emotion": "shocked", "camera": "close", "gesture": "shrug", "pauseAfter": 0.6},
+    {"character": "bulb", "text": "Yep. And those buys get returned 17 percent more.", "react": "worried", "camera": "zoom", "cue": "return", "pauseAfter": 0.15},
+    {"character": "stix", "text": "Fine. I'll return it… ooh, a flash sale!", "emotion": "happy", "react": "neutral", "camera": "close", "gesture": "point", "cue": "stock"}
+  ]
+}
